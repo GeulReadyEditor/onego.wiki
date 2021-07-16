@@ -19,12 +19,7 @@
 |actor|사용자|
 |basic flow|1. 마우스 오버 <br> 2. 화살표 등장 <br> 3. 클릭 시 화면 접힘|
 
-|분류|내용|
-|----|----|
-|usecase name|foldable|
-|usecase description|사용자가 불필요하다고 생각되는 기능을 화면 분할 단위로 접을 수 있다. |
-|actor|사용자|
-|basic flow|1. 마우스 오버 <br> 2. 화살표 등장 <br> 3. 클릭 시 화면 접힘|
+
 
 
 
