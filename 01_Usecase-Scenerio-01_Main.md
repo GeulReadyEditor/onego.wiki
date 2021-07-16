@@ -4,7 +4,7 @@
 |usecase description|추천 글을 클릭하면 해당 글로 이동한다.|
 |actor|모든사용자|
 |basic flow|1. 추천 글 클릭<br> 2. 해당 글로 이동|
-
+<br>
 
 |분류|내용|
 |----|----|
