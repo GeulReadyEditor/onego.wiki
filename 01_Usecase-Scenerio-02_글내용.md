@@ -38,10 +38,12 @@
 |분류|내용|
 |----|----|
 |usecase name|스크랩|
-|usecase description||
+|usecase description|글을 스크랩해서 나중에 다시 볼 수 있게 한다.|
 |actor|모든사용자|
-|basic flow||
-* 좋아요와 기능이 겹치는 게 아닐까?
+|basic flow(login o)|1. 스크랩 버튼을 클릭하면 좋아요된다.<br> 2. 스크랩 버튼을 다시 클릭하면 취소된다.|
+|basic flow(login x)|1. 스크랩 버튼을 클릭하면 로그인 창으로 이동한다.|
+
+* 좋아요와 스크랩 구현 이후 최근 본 글 고려
 
 |분류|내용|
 |----|----|
@@ -59,15 +61,6 @@
 |goal||
 |basic flow(login o)|1. 구독 버튼을 클릭하면 구독된다.<br> 2. 구독 버튼을 다시 클릭하면 취소된다.|
 |basic flow(login x)|1. 구독 버튼을 클릭하면 로그인 창으로 이동한다.|
-
-|분류|내용|
-|----|----|
-|usecase name|책갈피|
-|usecase description||
-|actor|로그인사용자|
-|basic flow(login o)||
-|basic flow(login x)||
-* 최근 본 글로 구현하면 되지 않을까?
 
 |분류|내용|
 |----|----|
