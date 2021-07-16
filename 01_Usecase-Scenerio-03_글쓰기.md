@@ -1,7 +1,7 @@
 |분류|내용|
 |----|----|
 |usecase name|저장|
-|usecase description|저장 버튼 클릭 혹은 단축키(Ctrl+S) 사용하여 저장|
+|usecase description|상단 저장 버튼 클릭 혹은 단축키(Ctrl+S) 사용하여 저장|
 |actor|사용자|
 |basic flow|1. 저장 버튼 클릭/단축키 사용 <br> 2. '저장되었습니다'문구 출력 <br> 3. 사용자가 작성한 내용 저장|
 
