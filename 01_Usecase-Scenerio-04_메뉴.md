@@ -84,10 +84,10 @@
 
 |분류|내용|
 |----|----|
-|usecase name|북마크|
-|usecase description|북마크 창으로 이동한다.|
+|usecase name|스크랩|
+|usecase description|스크랩한 글 창으로 이동한다.|
 |actor|로그인 사용자|
-|basic flow|1. 북마크 메뉴 클릭<br> 2. 북마크 창으로 이동한다.|
+|basic flow|1. 스크랩 메뉴 클릭<br> 2. 스크랩한 글 창으로 이동한다.|
 
 |분류|내용|
 |----|----|
