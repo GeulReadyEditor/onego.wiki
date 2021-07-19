@@ -12,6 +12,20 @@
 |actor|	로그인 사용자|
 |basic flow|1. 특정 목차 클릭<br> 2. 목차에 해당하는 글의 첫 부분으로 이동|
 
+|분류|내용|
+|----|----|
+|usecase name|목차 수정|
+|usecase description|특정 목차를 수정|
+|actor|	로그인 사용자|
+|basic flow|1. 특정 목차 수정 클릭<br> 2. 목차를 수정|
+
+|분류|내용|
+|----|----|
+|usecase name|목차 삭제|
+|usecase description|특정 목차를 삭제|
+|actor|	로그인 사용자|
+|basic flow|1. 특정 목차 삭제 클릭<br> 2. 목차를 삭제|
+
 <hr>
 
 |분류|내용|
