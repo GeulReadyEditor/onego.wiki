@@ -1,6 +1,8 @@
-HL-Header Left : 공통
-HR1-Header Right 1 : 글 밖
-HR2-Header Right 2 : 글 안
+HL-Header Left : 공통<br>
+HR1-Header Right 1 : 글 밖<br>
+HR2-Header Right 2 : 글 안<br>
+<br><br>
+
 |ID|요구사항|내용|
 |--|-------|----|
 |HL-001|사이드바|햄버거를 클릭하면 사이드바를 보여준다.|
