@@ -1,6 +1,7 @@
 HL-Header Left : 공통<br>
 HR1-Header Right 1 : 글 밖<br>
 HR2-Header Right 2 : 글 안<br>
+HR3-Header Right 3 : 글쓰기<br>
 <br>
 
 |ID|요구사항|내용|
@@ -14,3 +15,5 @@ HR2-Header Right 2 : 글 안<br>
 |HR2-001|좋아요|글을 좋아요한다.|
 |HR2-002|스크랩|글을 스크랩한다.|
 |HR2-003|댓글|글의 댓글창을 토글한다.|
+|HR3-001|임시저장|글 내용을 임시 저장한다.|
+|HR3-002|등록|글 내용을 등록한다.|
