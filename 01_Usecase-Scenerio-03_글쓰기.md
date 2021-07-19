@@ -7,7 +7,7 @@
 
 |분류|내용|
 |----|----|
-|usecase name|헤더|
+|usecase name|리본메뉴|
 |usecase description|글쓰기에 필요한 에디터 기능 집합|
 |actor|	로그인 사용자|
 |basic flow|<li> 다크모드 <br><li>글자 크기 조정 <br><li>좌우 정렬 <br><li>글씨 굵기 및 기울임꼴<br><li>글씨 색상|
