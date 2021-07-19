@@ -1,7 +1,7 @@
 HL-Header Left : 공통<br>
 HR1-Header Right 1 : 글 밖<br>
 HR2-Header Right 2 : 글 안<br>
-<br><br>
+<br>
 
 |ID|요구사항|내용|
 |--|-------|----|
