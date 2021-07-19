@@ -31,7 +31,7 @@
 |----|----|
 |usecase name|좋아요|
 |usecase description|글을 좋아요한다.|
-|actor|로그인 사용자|
+|actor|모든사용자|
 |basic flow(login o)|1. 좋아요 버튼을 클릭하면 좋아요된다.<br> 2. 좋아요 버튼을 다시 클릭하면 취소된다.|
 |basic flow(login x)|1. 좋아요 버튼을 클릭하면 로그인 창으로 이동한다.|
 
@@ -59,7 +59,6 @@
 |usecase name|구독|
 |usecase description|작성자를 구독한다.|
 |actor|로그인사용자|
-|goal||
 |basic flow(login o)|1. 구독 버튼을 클릭하면 구독된다.<br> 2. 구독 버튼을 다시 클릭하면 취소된다.|
 |basic flow(login x)|1. 구독 버튼을 클릭하면 로그인 창으로 이동한다.|
 
