@@ -8,8 +8,8 @@
 |DELETE|/content|글을 삭제한다.|{contentId:String}||
 |GET|/comment|댓글을 가져온다.|{contentId:String, pageNumber: Int }||
 |POST|/comment|댓글을 등록한다.|{contentId:String, comment:String}||
-|PUT|/comment|댓글을 수정한다.|{commentID:String, comment:String }||
-|DELETE|/comment|댓글을 삭제한다.|{commentID:String, }||
+|PUT|/comment|댓글을 수정한다.|{commentId:String, comment:String }||
+|DELETE|/comment|댓글을 삭제한다.|{commentId:String, }||
 
 
 <br><br>
