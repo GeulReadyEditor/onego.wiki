@@ -2,24 +2,26 @@
 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/content|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{userId:String, tag:String}||
-|PUT|/content|글을 수정한다.|{}||
+|GET|/content|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{userId:String, tag:String , pageNumber: Int}||
+|POST|/content|글을 저장한다.|{contentId:String, userId:String, userNickname:String, temp_board}||
+|PUT|/content|글을 수정한다.|{contentId:String, temp_board}||
 |DELETE|/content|글을 삭제한다.|{contentId:String}||
-|POST|/content|글을 등록한다.|{contentId:String, userId:String}||
+
+|GET|/comment|댓글을 가져온다.|{contentId:String, pageNumber: Int }||
+|POST|/comment|댓글을 등록한다.|{contentId:String, comment:String}||
+|PUT|/comment|댓글을 수정한다.|{commentID:String, comment:String }||
+|DELETE|/comment|댓글을 삭제한다.|{commentID:String, }||
+
+
 <br><br>
 
 ### User<br>
 
-|Method|URI|반환 값|
-|:---:|:---:|----|
-||ROOT/|게시글 목록?|
-||ROOT/||
-<br><br>
+|Method|Path Parameter|설명|Request Field|Response Field|
+|:---:|:---:|----|---|---|
+|GET|/user/|사용자 정보를 가져온다|{userId:String}||
+|POST|/user|사용자 정보를 저장한다.|{userId:String, userId:String, userNickname:String, temp_board}||
+|PUT|/user|사용자 정보를 수정한다.|{scrap_board_id:String,like_board_id:String,follower_user_id:String,following_user_id:String,tag:String,nickname:String}||
+|DELETE|/user|사용자 삭제한다.|{user_id:String}||
 
-### Content<br>
-
-|Method|URI|반환 값|
-|:---:|:---:|----|
-||ROOT/|게시글 목록?|
-||ROOT/||
 <br><br>
