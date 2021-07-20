@@ -6,7 +6,6 @@
 |POST|/content|글을 저장한다.|{contentId:String, userId:String, userNickname:String, temp_board}||
 |PUT|/content|글을 수정한다.|{contentId:String, temp_board}||
 |DELETE|/content|글을 삭제한다.|{contentId:String}||
-
 |GET|/comment|댓글을 가져온다.|{contentId:String, pageNumber: Int }||
 |POST|/comment|댓글을 등록한다.|{contentId:String, comment:String}||
 |PUT|/comment|댓글을 수정한다.|{commentID:String, comment:String }||
