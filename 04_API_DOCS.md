@@ -2,10 +2,12 @@
 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/content|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>&nbsp;&nbsp;userId:String, <br>&nbsp;&nbsp;tag:String , <br>&nbsp;&nbsp;pageNumber: Int<br>}||
-|POST|/content|글을 저장한다.|{temp_board}||
-|PUT|/content|글을 수정한다.|{temp_board}||
-|DELETE|/content|글을 삭제한다.|{boardIdx:String}||
+|GET|/temp_board|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>&nbsp;&nbsp;userId:String, <br>&nbsp;&nbsp;tag:String , <br>&nbsp;&nbsp;pageNumber: Int<br>}||
+|POST|/temp_board|글을 저장한다.|{temp_board}||
+|PUT|/temp_board|글을 수정한다.|{temp_board}||
+|GET|/board|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>&nbsp;&nbsp;userId:String, <br>&nbsp;&nbsp;tag:String , <br>&nbsp;&nbsp;pageNumber: Int<br>}||
+|POST|/board|글을 저장한다.|{temp_board}||
+|DELETE|/temp_board|글을 삭제한다.|{boardIdx:String}||
 |GET|/comment|댓글을 가져온다.|{commentId:String, pageNumber: Int }||
 |POST|/comment|댓글을 등록한다.|{commentId:String, comment:String}||
 |PUT|/comment|댓글을 수정한다.|{commentId:String, comment:String }||
