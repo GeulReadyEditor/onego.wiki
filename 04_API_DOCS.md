@@ -20,7 +20,7 @@
 |:---:|:---:|----|---|---|
 |GET|/user/|사용자 정보를 가져온다|{userId:String}||
 |POST|/user|사용자 정보를 저장한다|{userId:String, userId:String, userNickname:String, temp_board}||
-|PUT|/user|사용자 정보를 수정한다|{scrap_board_id:String,like_board_id:String,follower_user_id:String,following_user_id:String,tag:String,nickname:String}||
+|PUT|/user|사용자 정보를 수정한다||{scrap_board_id:String,like_board_id:String,follower_user_id:String,following_user_id:String,tag:String,nickname:String}||
 |DELETE|/user|사용자 삭제한다|{user_id:String}||
 
 <br><br>
