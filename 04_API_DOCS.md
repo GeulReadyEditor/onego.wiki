@@ -2,10 +2,10 @@
 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/temp_board|Find 5 contents in a page, message body의 내용에 따라 각각 검색 가능 |{<br>userId:String, <br>boardIdx:String,<br>tag:String , <br>pageNumber: Int<br>}|temp_board|
+|GET|/temp_board|Find 5 contents in a page, message body의 parameter에 따라 각각 검색 가능 |{<br>userId:String, <br>boardIdx:String,<br>tag:String , <br>pageNumber: Int<br>}|temp_board|
 |POST|/temp_board|글을 저장한다.|{temp_board}|boolean|
 |PUT|/temp_board|글을 수정한다.|{temp_board}|boolean|
-|GET|/board|한 페이지당 5개의 board 데이터를 불러온다. contents, message body의 내용에 따라 tag, 작성자 id로 |{<br>userId:String,<br> title:String, <br>nickName:String,<br>tag:String , <br>pageNumber: Int<br>}|List&lt;board&gt;|
+|GET|/board|한 페이지당 5개의 board 데이터를 불러온다. contents, message body의 parameter에 따라 각각 검색 가능 |{<br>userId:String,<br> title:String, <br>nickName:String,<br>tag:String , <br>pageNumber: Int<br>}|List&lt;board&gt;|
 |POST|/board|작성 중인 글을 포스팅한다.|{temp_board}|boolean|
 |DELETE|/board|포스트 글을 삭제한다.|{boardIdx:String}|boolean|
 |GET|/comment|포스트의 댓글을 가져온다.|{commentId:String, pageNumber: Int }|comment|
