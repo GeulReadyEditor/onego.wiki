@@ -24,4 +24,5 @@
 |POST|/user|사용자 정보를 저장한다|{<br>userId:String, <br>userId:String, <br>userNickname:String, <br>temp_board<br>}|boolean|
 |PUT|/user|사용자 정보를 수정한다|{<br>scrap_board_id:String,<br>like_board_id:String,<br>follower_user_id:String, <br>following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
 |DELETE|/user|사용자 삭제한다|{user_id:String}|boolean|
+
 <br><br>
