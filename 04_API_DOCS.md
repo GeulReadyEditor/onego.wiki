@@ -2,16 +2,16 @@
 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/temp_board|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>&nbsp;&nbsp;userId:String, <br>boardIdx:String,<br>&nbsp;&nbsp;tag:String , <br>&nbsp;&nbsp;pageNumber: Int<br>}||
-|POST|/temp_board|글을 저장한다.|{temp_board}||
-|PUT|/temp_board|글을 수정한다.|{temp_board}||
-|GET|/board|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>&nbsp;&nbsp;userId:String,<br> title:String, <br>nickName:String,<br>&nbsp;&nbsp;tag:String , <br>&nbsp;&nbsp;pageNumber: Int<br>}||
-|POST|/board|글을 저장한다.|{temp_board}||
-|DELETE|/board|글을 삭제한다.|{boardIdx:String}||
-|GET|/comment|댓글을 가져온다.|{commentId:String, pageNumber: Int }||
-|POST|/comment|댓글을 등록한다.|{commentId:String, comment:String}||
-|PUT|/comment|댓글을 수정한다.|{commentId:String, comment:String }||
-|DELETE|/comment|댓글을 삭제한다.|{commentId:String, }||
+|GET|/temp_board|Find 5 contents in a page, message body의 내용에 따라 tag, 작성자 id로 |{<br>userId:String, <br>boardIdx:String,<br>tag:String , <br>pageNumber: Int<br>}|temp_board|
+|POST|/temp_board|글을 저장한다.|{temp_board}|boolean|
+|PUT|/temp_board|글을 수정한다.|{temp_board}|boolean|
+|GET|/board|한 페이지당 5개의 board 데이터를 불러온다. contents, message body의 내용에 따라 tag, 작성자 id로 |{<br>userId:String,<br> title:String, <br>nickName:String,<br>tag:String , <br>pageNumber: Int<br>}|List&lt;board&gt;|
+|POST|/board|작성 중인 글을 포스팅한다.|{temp_board}|boolean|
+|DELETE|/board|포스트 글을 삭제한다.|{boardIdx:String}|boolean|
+|GET|/comment|포스트의 댓글을 가져온다.|{commentId:String, pageNumber: Int }|comment|
+|POST|/comment|포스트의 댓글을 등록한다.|{commentId:String, comment:String}|boolean|
+|PUT|/comment|포스트의 댓글을 수정한다.|{commentId:String, comment:String }|boolean|
+|DELETE|/comment|포스트의 댓글을 삭제한다.|{commentId:String, }|boolean|
 
 
 <br><br>
@@ -20,9 +20,8 @@
 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
-|GET|/user/|사용자 정보를 가져온다|{userId:String}||
-|POST|/user|사용자 정보를 저장한다|{<br>&nbsp;&nbsp;userId:String, <br>&nbsp;&nbsp;userId:String, <br>&nbsp;&nbsp;userNickname:String, <br>&nbsp;&nbsp;temp_board<br>}||
-|PUT|/user|사용자 정보를 수정한다|{<br>&nbsp;&nbsp;scrap_board_id:String,<br>&nbsp;&nbsp;like_board_id:String,<br>&nbsp;&nbsp;follower_user_id:String, <br>&nbsp;&nbsp;following_user_id:String, <br>&nbsp;&nbsp;tag:String, <br>&nbsp;&nbsp;nickname:String<br>}||
-|DELETE|/user|사용자 삭제한다|{user_id:String}||
-
+|GET|/user/|사용자 정보를 가져온다|{userId:String}|user|
+|POST|/user|사용자 정보를 저장한다|{<br>userId:String, <br>userId:String, <br>userNickname:String, <br>temp_board<br>}|boolean|
+|PUT|/user|사용자 정보를 수정한다|{<br>scrap_board_id:String,<br>like_board_id:String,<br>follower_user_id:String, <br>following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
+|DELETE|/user|사용자 삭제한다|{user_id:String}|boolean|
 <br><br>
