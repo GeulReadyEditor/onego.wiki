@@ -84,6 +84,13 @@
 
 |분류|내용|
 |----|----|
+|usecase name|내 원고 목록|
+|usecase description|내가 작성한 글과 임시 저장한 글을 볼 수 있는 창으로 이동한다.|
+|actor|로그인 사용자|
+|basic flow|1. 내 원고 목록 메뉴 클릭<br> 2. 내가 작성한 글과 임시 저장한 글을 볼 수 있는 창으로 이동한다.|
+
+|분류|내용|
+|----|----|
 |usecase name|스크랩|
 |usecase description|스크랩한 글 창으로 이동한다.|
 |actor|로그인 사용자|
