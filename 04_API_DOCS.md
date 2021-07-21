@@ -23,7 +23,7 @@
 |:---:|:---:|:----:|---|---|
 |GET|/user/|사용자 정보를 가져온다|{<br>&nbsp;_id:String<br>}|user|
 |POST|/user|사용자 정보를 저장한다|{<br>&nbsp;_id:String, <br>&nbsp;email:String,<br>&nbsp;nickName:String <br>&nbsp;intro:String <br>&nbsp;profileImage:String<br>}|boolean|
-|PUT|/user|사용자 정보를 수정한다|{<br>&nbsp;scrap_board_id:String,<br>&nbsp;like_board_id:String,<br>&nbsp;follower_user_id:String, <br>&nbsp;following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
+|PUT|/user|요청(command)에 따라 사용자 정보를 수정한다|{<br>&nbsp;command:string<br>&nbsp;nickName:String <br>&nbsp;intro:String <br>&nbsp;profileImage:String<br>&nbsp;scrap_board_id:String,<br>&nbsp;like_board_id:String,<br>&nbsp;follower_user_id:String, <br>&nbsp;following_user_id:String, <br>&nbsp;tag:String<br>}|boolean|
 |DELETE|/user|사용자 삭제한다|{<br>&nbsp;user_id:String<br>}|boolean|
 
 <br><br>
