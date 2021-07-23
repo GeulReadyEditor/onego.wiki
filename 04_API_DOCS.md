@@ -10,7 +10,7 @@
 |POST|/board|작성 중인 글을 포스팅한다.|{<br>&nbsp;temp_board<br>}|boolean|
 |DELETE|/board|포스트 글을 삭제한다.|{<br>&nbsp;boardId:String<br>}|boolean|
 |GET|/comment|포스트의 댓글을 페이지당 10개 가져온다.|{<br>&nbsp;boardId:String<br>&nbsp;commentNo:String, <br>&nbsp;pageNumber: Int <br>}|List&lt;comment&gt;|
-|POST|/comment|포스트의 댓글을 등록한다.|{<br>&nbsp;boardId:String<br>&nbsp;commentNo:String, <br>&nbsp;comment:String <br>}|boolean|
+|POST|/comment|포스트의 댓글을 등록한다.|{<br>&nbsp;boardId:String, <br>&nbsp;comment:String <br>}|boolean|
 |PUT|/comment|포스트의 댓글을 수정한다.|{<br>&nbsp;boardId:String<br>&nbsp;commentNo:String, <br>&nbsp;comment:String <br>}|boolean|
 |DELETE|/comment|포스트의 댓글을 삭제한다.|{<br>&nbsp;boardId:String<br>commentNo:String<br>}|boolean|
 
