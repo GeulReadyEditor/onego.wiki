@@ -1,10 +1,26 @@
 ### Content<br>
 ### 객체 설명<br>
+#### Board
+|Variable Type|Variable Name|
+|:---:|:---:|
+|String|id|
+|String|userId|
+|String|nickName|
+|String|title|
+|String|subitle|
+|String|titleImage|
+|int|likes|
+|Date|modDatetime|
+|List&lt;Content&gt;|contents|
+|List&lt;Comment&gt;|comments|
+|List&lt;String&gt;|tags|
+<br>
 #### TempBoard
 |Variable Type|Variable Name|
 |:---:|:---:|
 |String|id|
 |String|userId|
+|String|title|
 |String|subitle|
 |String|titleImage|
 |Date|modDatetime|
@@ -20,6 +36,16 @@
 |String|title|
 |String|subitle|
 |String|content|
+<br>
+
+#### Comment
+|Variable Type|Variable Name|
+|:---:|:---:|
+|String|id|
+|String|userId|
+|String|nickName|
+|String|comment|
+|Date|modDatetime|
 <br>
 
 #### Memo
