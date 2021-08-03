@@ -2,7 +2,7 @@
 -TempBoard API
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/temp_board|한 페이지당 최대 5개의 temp_board 데이터를 불러온다,id로 검색시 길이가 1인 List&lt;temp_board&gt; 반환, message body의 parameter에 따라 각각 검색 가능 |{<br>&nbsp;userId:String, <br>&nbsp;id:String,<br>&nbsp;tag:String , <br>&nbsp;pageNumber: Int<br>}|List&lt;temp_board&gt;|
+|GET|/temp_board|한 페이지당 최대 5개의 temp_board 데이터를 불러온다,id로 검색시 길이가 1인 List&lt;temp_board&gt; 반환, message body의 parameter에 따라 각각 검색 가능 |{<br>&nbsp;userId:String, <br>&nbsp;id:String,<br>&nbsp;tag:String , <br>&nbsp;pageNumber:int<br>}|List&lt;temp_board&gt;|
 |POST|/temp_board|temp_board를 저장한다. 저장할때마다 tempBoardId를 갱신해줘야 한다.|{<br>&nbsp;temp_board<br>}|String tempBoardId|
 |DELETE|/temp_board|temp_board를 삭제한다.|{<br>&nbsp;boardIdx:String<br>}|boolean|
 
