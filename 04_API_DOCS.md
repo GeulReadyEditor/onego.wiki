@@ -1,4 +1,35 @@
 ### Content<br>
+### 객체 설명<br>
+#### TempBoard
+|Variable Type|Variable Name|
+|:---:|:---:|
+|String|id|
+|String|userId|
+|String|subitle|
+|String|titleImage|
+|Date|modDatetime|
+|List<Content>|contents|
+|List<Memo>|memos|
+|List<String>|tags|
+<br>
+
+#### Content
+|Variable Type|Variable Name|
+|:---:|:---:|
+|int|no|
+|String|title|
+|String|subitle|
+|String|content|
+<br>
+
+#### Memo
+|Variable Type|Variable Name|
+|:---:|:---:|
+|int|no|
+|String|memo|
+<br>
+
+
 -TempBoard API
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
