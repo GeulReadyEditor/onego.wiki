@@ -57,7 +57,7 @@
 <br>
 
 
--TempBoard API
+#### TempBoard API
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
 |GET|/tempBoard|한 페이지당 최대 5개의 tempBoard 데이터를 불러온다 |{<br>&nbsp;userId:String, <br>&nbsp;pageNumber:int<br>}|List&lt;tempBoard&gt;|
@@ -65,8 +65,9 @@
 |POST|/tempBoard|tempBoard를 저장 하고 생성한 tempBoardId를 받는다.|{<br>&nbsp;tempBoard<br>(id 입력x)<br>}|String tempBoardId|
 |POST|/tempBoard|tempBoard를 수정 하고 갱신한 tempBoardId를 받는다. |{<br>&nbsp;tempBoard<br>}|String tempBoardId|
 |DELETE|/tempBoard|tempBoard를 삭제한다.|{<br>&nbsp;boardIdx:String<br>}|boolean|
+<br>
 
--Board&Comment API
+#### Board&Comment API
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
 |GET|/board|한 페이지당 최대 5개의 board 데이터를 불러온다, boardId로 검색시 길이가 1인 List&lt;temp_board&gt;를 반환. message body의 parameter에 따라 각각 검색 가능 |{<br>&nbsp; boardId:String <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; userId:String, <br>&nbsp; pageNumber:Int <br>}<br>{<br>&nbsp; title:String, <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; nickName:String, <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; tag:String ,  <br>&nbsp; pageNumber:Int <br>}  |List&lt;board&gt;|
@@ -77,12 +78,9 @@
 |POST|/comment|포스트의 댓글을 등록한다.|{<br>&nbsp;commentId:String, <br>&nbsp;comment:String <br>}|boolean|
 |PUT|/comment|포스트의 댓글을 수정한다.|{<br>&nbsp;commentId:String, <br>&nbsp;comment:String <br>}|boolean|
 |DELETE|/comment|포스트의 댓글을 삭제한다.|{<br>commentId:String<br>}|boolean|
+<br>
 
-
-<br><br>
-
-### User<br>
-
+#### User
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
 |GET|/user/|사용자 정보를 가져온다|{<br>&nbsp;userId:String<br>}|user|
