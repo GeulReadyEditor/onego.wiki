@@ -9,8 +9,8 @@
 |String|titleImage|
 |Date|modDatetime|
 |List&lt;Content&gt;|contents|
-|List<Memo>|memos|
-|List<String>|tags|
+|List&lt;Memo&gt;|memos|
+|List&lt;String&gt;|tags|
 <br>
 
 #### Content
