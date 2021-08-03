@@ -3,7 +3,7 @@
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
 |GET|/tempBoard|한 페이지당 최대 5개의 temp_board 데이터를 불러온다 |{<br>&nbsp;userId:String, <br>&nbsp;pageNumber:int<br>}|List&lt;tempBoard&gt;|
-|GET|/tempBoard|tempBoardId에 대응되는 특정 temp_board 데이터를 불러온다 |{<br>&nbsp;userId:String, <br>&nbsp;tempBoardId:String, <br>&nbsp;pageNumber:int<br>}|List&lt;tempBoard&gt;|
+|GET|/tempBoard|tempBoardId에 대응되는 특정 temp_board 데이터를 불러온다 |{<br>&nbsp;userId:String, <br>&nbsp;tempBoardId:String, <br>}|List&lt;tempBoard&gt;|
 |POST|/tempBoard|temp_board를 저장한다. 저장할때마다 tempBoardId를 갱신해줘야 한다.|{<br>&nbsp;temp_board<br>}|String tempBoardId|
 |DELETE|/tempBoard|temp_board를 삭제한다.|{<br>&nbsp;boardIdx:String<br>}|boolean|
 
