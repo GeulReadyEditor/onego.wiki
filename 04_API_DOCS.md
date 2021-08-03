@@ -8,7 +8,7 @@
 |String|subitle|
 |String|titleImage|
 |Date|modDatetime|
-|List<Content>|contents|
+|List&lt<&gtContent&lt>&gt|contents|
 |List<Memo>|memos|
 |List<String>|tags|
 <br>
