@@ -15,6 +15,7 @@
 |List&lt;Comment&gt;|comments|
 |List&lt;String&gt;|tags|
 <br>
+
 #### TempBoard
 |Variable Type|Variable Name|
 |:---:|:---:|
