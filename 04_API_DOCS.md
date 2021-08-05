@@ -83,9 +83,9 @@
 #### User
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
-|GET|/user/|사용자 정보를 가져온다|{<br>&nbsp;userId:String<br>}|user|
+|GET|/user/{email}|사용자 정보를 가져온다|{<br>&nbsp;email:String<br>}|user|
 |POST|/user|사용자 정보를 저장한다|{<br>&nbsp;userId:String, <br>&nbsp;userNickname:String <br>&nbsp;tags:List&lt;tag&gt;<br>}|boolean|
 |PUT|/user|사용자 정보를 수정한다|{<br>&nbsp;scrap_board_id:String,<br>&nbsp;like_board_id:String,<br>&nbsp;follower_user_id:String, <br>&nbsp;following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
-|DELETE|/user|사용자 삭제한다|{<br>&nbsp;user_id:String<br>}|boolean|
+|DELETE|/user/{email}|사용자 삭제한다|{<br>&nbsp;email:String<br>}|boolean|
 
 <br><br>
