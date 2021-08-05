@@ -70,7 +70,7 @@
 #### Board&Comment API
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|----|---|---|
-|GET|/board|한 페이지당 최대 5개의 board 데이터를 불러온다, boardId로 검색시 길이가 1인 List&lt;temp_board&gt;를 반환. message body의 parameter에 따라 각각 검색 가능 |{<br>&nbsp; boardId:String <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; userId:String, <br>&nbsp; pageNumber:Int <br>}<br>{<br>&nbsp; title:String, <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; nickName:String, <br>&nbsp; pageNumber:Int <br>} <br>{<br>&nbsp; tag:String ,  <br>&nbsp; pageNumber:Int <br>}  |List&lt;board&gt;|
+|GET|/board|한 페이지당 최대 5개의 board 데이터를 불러온다, boardId로 검색시 길이가 1인 List&lt;temp_board&gt;를 반환. message body의 parameter에 따라 각각 검색 가능 |{<br>&nbsp; boardId:String,<br>&nbsp; userId:String, <br>&nbsp; title:String, <br>&nbsp; nickName:String,<br>&nbsp; tag:String ,  <br>&nbsp; (*필수)pageNumber:Int <br>}  |List&lt;board&gt;|
 |POST|/board|작성 중인 글을 포스팅한다.|{<br>&nbsp; userId:String, <br>&nbsp; nickName:String, <br>&nbsp; title:String, <br>&nbsp; subtitle:String, <br>&nbsp; titleImage:String, &nbsp; contents:List&lt;Content&gt;, <br>&nbsp; tags:List&lt;String&gt; <br>}|boolean|
 |PUT|/board|포스트된 글을 수정한다.|{<br>&nbsp; boardId:String <br>&nbsp; contents:List&lt;Content&gt; <br>}|boolean|
 |DELETE|/board|포스트 글을 삭제한다.|{<br>&nbsp;boardId:String<br>}|boolean|
@@ -84,8 +84,8 @@
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
 |GET|/user/{email}|사용자 정보를 가져온다|{<br>&nbsp;email:String<br>}|user|
-|POST|/user|사용자 정보를 저장한다|{<br>&nbsp;userId:String, <br>&nbsp;userNickname:String <br>&nbsp;tags:List&lt;tag&gt;<br>}|boolean|
-|PUT|/user|사용자 정보를 수정한다|{<br>&nbsp;scrap_board_id:String,<br>&nbsp;like_board_id:String,<br>&nbsp;follower_user_id:String, <br>&nbsp;following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
+|POST|/user|사용자 정보를 저장한다|{<br>&nbsp;email:String, <br>&nbsp;userNickname:String <br>&nbsp;tags:List&lt;tag&gt;<br>}|boolean|
+|PUT|/user|사용자 정보를 수정한다,<br>개별 수정 가능|{<br>&nbsp;scrap_board_id:String,<br>&nbsp;like_board_id:String,<br>&nbsp;follower_user_id:String, <br>&nbsp;following_user_id:String, <br>tag:String, <br>nickname:String<br>}|boolean|
 |DELETE|/user/{email}|사용자 삭제한다|{<br>&nbsp;email:String<br>}|boolean|
 
 <br><br>
