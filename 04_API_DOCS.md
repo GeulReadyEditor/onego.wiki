@@ -91,3 +91,12 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |DELETE|/user/{email}|사용자 삭제한다|{<br>&nbsp;email:String<br>}|boolean|
 
 <br><br>
+
+#### Followers
+|Method|Path Parameter|설명|Request Field|Response Field|
+|:---:|:---:|:----:|---|---|
+|GET|/followers/{email}|사용자 follower를 가져온다|{}|user|
+|POST|/followers/{email}|사용자 follower를 추가한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
+|DELETE|/followers/{email}|사용자 follower를 삭제한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
+
+<br><br>
