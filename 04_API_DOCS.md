@@ -63,8 +63,8 @@
 |GET|/tempBoard|한 페이지당 최대 5개의 tempBoard 데이터를 불러온다 |{<br>&nbsp;userEmail:String, <br>&nbsp;pageNumber:int<br>}|List&lt;tempBoard&gt;|
 |GET|/tempBoard|tempBoardId에 대응되는 특정 tempBoard 데이터를 불러온다 |{<br>&nbsp;tempBoardId:String, <br>}|List&lt;tempBoard&gt;|
 |GET|/tempBoard/count|tempBoardId에 대응되는 tempBoard 갯수를 불러온다 |{<br>&nbsp;userEmail:String, <br>}|List&lt;tempBoard&gt;|
-|POST|/tempBoard|tempBoard를 저장 하고 생성한 tempBoardId를 받는다.|{<br>&nbsp;tempBoard<br>(id 입력x)<br>}|String tempBoardId|
-|POST|/tempBoard|tempBoard를 수정 하고 갱신한 tempBoardId를 받는다. |{<br>&nbsp;tempBoard<br>}|String tempBoardId|
+|POST|/tempBoard|tempBoard를 저장 하고 생성한 tempBoardId를 받는다.|{<br>&nbsp;tempBoard<br>(id 입력x)<br>}|tempBoardId:String|
+|POST|/tempBoard|tempBoard를 수정 하고 갱신한 tempBoardId를 받는다. |{<br>&nbsp;tempBoard<br>}| tempBoardId:String|
 |DELETE|/tempBoard|tempBoard를 삭제한다.|{<br>&nbsp;boardIdx:String<br>}|boolean|
 <br>
 
@@ -98,5 +98,13 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |GET|/followers/{email}|사용자 follower를 가져온다|{}|user|
 |POST|/followers/{email}|사용자 follower를 추가한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
 |DELETE|/followers/{email}|사용자 follower를 삭제한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
+
+<br><br>
+
+#### Like
+|Method|Path Parameter|설명|Request Field|Response Field|
+|:---:|:---:|:----:|---|---|
+|POST|/{boardId}|게시글에 좋아요 버튼을 누르면, 게시글의 좋아요 count가 1 증가하고 user의 좋아요 글 목록에 게시글이 추가된다.|{<br>&nbsp;userEmail:String<br>}|boardLikes:int|
+|POST|/{boardId}|좋아요 버튼을 누른 게시글에 좋아요 버튼을 다시 누르면, 게시글의 좋아요 count가 1 감소하고 user의 좋아요 글 목록에 해당 게시글이 삭제된다.|{<br>&nbsp;userEmail:String<br>}|boardLikes:int|
 
 <br><br>
