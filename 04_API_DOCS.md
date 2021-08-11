@@ -4,7 +4,7 @@
 |Variable Type|Variable Name|
 |:---:|:---:|
 |String|id|
-|String|userId|
+|String|email|
 |String|nickName|
 |String|title|
 |String|subitle|
@@ -20,7 +20,7 @@
 |Variable Type|Variable Name|
 |:---:|:---:|
 |String|id|
-|String|userId|
+|String|email|
 |String|title|
 |String|subitle|
 |String|titleImage|
@@ -43,7 +43,7 @@
 |Variable Type|Variable Name|
 |:---:|:---:|
 |String|id|
-|String|userId|
+|String|email|
 |String|nickName|
 |String|comment|
 |Date|modDatetime|
@@ -86,19 +86,21 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
 |GET|/user/{email}|사용자 정보를 가져온다|{<br>&nbsp;email:String<br>}|user|
-|POST|/user|사용자 정보를 저장한다|{<br>&nbsp;email:String,<br>&nbsp;name:string,<br>&nbsp;nickname:String,<br>&nbsp;intro:String,<br>&nbsp;profileImage:String<br>}|boolean|
-|PUT|/user|사용자 정보를 수정한다,<br>개별 수정 가능|{<br>&nbsp;email:String,<br>&nbsp;name:string,<br>&nbsp;nickname:String,<br>&nbsp;intro:String,<br>&nbsp;profileImage:String<br>}|boolean|
+|POST|/user|사용자 정보를 저장한다|{<br>&nbsp;email:String, <br>&nbsp;nickname:String,<br>&nbsp;intro:String<br>}|boolean|
+|PUT|/user|사용자 정보를 수정한다,<br>개별 수정 가능|{<br>&nbsp;nickname:String,<br>&nbsp;intro:String,<br>&nbsp;profileImage:MultipartFile,<br>&nbsp;tag:String<br>}|boolean|
 |DELETE|/user/{email}|사용자 삭제한다|{<br>&nbsp;email:String<br>}|boolean|
 
 <br><br>
 
-#### Followers
+#### Follow
 |Method|Path Parameter|설명|Request Field|Response Field|
 |:---:|:---:|:----:|---|---|
-|GET|/followers/{email}|사용자 follower를 가져온다|{}|user|
-|POST|/followers/{email}|사용자 follower를 추가한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
-|DELETE|/followers/{email}|사용자 follower를 삭제한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
+|GET|/followers/{email}|사용자 follower 목록을 가져온다|{}|List&lt;String&gt;|
+|GET|/followings/{email}|사용자 following 목록을 가져온다|{}|List&lt;String&gt;|
+|POST|/followings/{email}|email의 following 목록에 followrEmail을 추가하고 followEmail의 follower목록에 email을 추가한다 |{<br>&nbsp;followEmail:String<br>}|boolean|
+|DELETE|/followings/{email}|email의 following 목록에 followrEmail을 삭제하고 followEmail의 follower목록에 email을 삭제한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
 
+<br><br>
 <br><br>
 
 #### Like
