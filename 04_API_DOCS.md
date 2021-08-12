@@ -87,7 +87,7 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |:---:|:---:|:----:|---|---|
 |GET|/users/{email}|사용자 정보를 가져온다|{<br>&nbsp;email:String<br>}|user|
 |POST|/users|사용자 정보를 저장한다|{<br>&nbsp;email:String, <br>&nbsp;nickname:String,<br>&nbsp;intro:String<br>}|boolean|
-|PUT|/users/{email}|사용자 정보를 수정한다,<br>개별 수정 가능|{<br>&nbsp;nickname:String,<br>&nbsp;intro:String,<br>&nbsp;profileImage:MultipartFile,<br>&nbsp;tag:String<br>}|boolean|
+|PUT|/users/{email}|사용자 정보를 수정한다,<br>개별 수정 가능|{<br>&nbsp;nickname:String,<br>&nbsp;intro:String,<br>&nbsp;profileImageFile:MultipartFile,<br>&nbsp;tag:String<br>}|boolean|
 |DELETE|/users/{email}|사용자 삭제한다|{<br>&nbsp;email:String<br>}|boolean|
 
 <br><br>
