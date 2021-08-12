@@ -78,7 +78,7 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |DELETE|/board|포스트 글을 삭제한다.|{<br>&nbsp;boardId:String<br>}|boolean|
 |GET|/comment|포스트의 댓글을 10개씩 한 페이지를 가져온다.|{<br>&nbsp;boardId:String, <br>&nbsp;pageNumber:Int <br>}|List&lt;comment&gt;|
 |POST|/comment|포스트의 댓글을 등록한다.|{<br>&nbsp;boardtId:String,<br>&nbsp;userEmail,<br>&nbsp;nickName:String, <br>&nbsp;comment:String <br>}|boolean|
-|PUT|/comment|포스트의 댓글을 수정한다.|{<br>&nbsp;boardId:String, <br>&nbsp;commentId, <br>&nbsp;<br>&nbsp;comment:String <br>}|boolean|
+|PUT|/comment|포스트의 댓글을 수정한다.|{<br>&nbsp;boardId:String, <br>&nbsp;commentId, <br>&nbsp;comment:String <br>}|boolean|
 |DELETE|/comment|포스트의 댓글을 삭제한다.|{<br>&nbsp;boardId:String, <br>&nbsp;commentId<br>}|boolean|
 <br>
 
