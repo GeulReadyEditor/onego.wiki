@@ -98,7 +98,7 @@ GET|/board/count|검색시(title,nickName,tag 각각을 이용한 검색가능, 
 |GET|/followers/{email}|사용자 follower 목록을 가져온다|{}|List&lt;String&gt;|
 |GET|/followings/{email}|사용자 following 목록을 가져온다|{}|List&lt;String&gt;|
 |POST|/followings/{email}|email의 following 목록에 followrEmail을 추가하고 followEmail의 follower목록에 email을 추가한다 |{<br>&nbsp;followEmail:String<br>}|boolean|
-|DELETE|/followings/{email}|email의 following 목록에 followrEmail을 삭제하고 followEmail의 follower목록에 email을 삭제한다|{<br>&nbsp;followerEmail:String<br>}|boolean|
+|DELETE|/followings/{email}|email의 following 목록에 followrEmail을 삭제하고 followEmail의 follower목록에 email을 삭제한다|{<br>&nbsp;followEmail:String<br>}|boolean|
 
 <br><br>
 <br><br>
