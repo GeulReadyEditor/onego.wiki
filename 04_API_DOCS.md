@@ -56,6 +56,20 @@
 |String|memo|
 <br>
 
+### User
+|Variable Type|Variable Name|
+|:---:|:---:|
+|String|userId|
+|String|email|
+|String|nickName|
+|String|intro|
+|String|profileImage|
+|List&lt;String&gt;|scraps|
+|List&lt;String&gt;|likes|
+|List&lt;String&gt;|followers|
+|List&lt;String&gt;|followings|
+|List&lt;String&gt;|tags|
+
 
 #### TempBoard API
 |Method|Path Parameter|설명|Request Field|Response Field|
